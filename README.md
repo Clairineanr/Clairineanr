@@ -19,6 +19,14 @@
     </picture>
   </a>
   &nbsp;
+  <a href="https://clairineanr.github.io/assets/CV_Clairine_Anargya_Athallah.pdf" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cv-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-cv-light.svg" />
+      <img src="./assets/btn-cv-light.svg" alt="CV (PDF)" height="36" />
+    </picture>
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/clairineanargya" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
